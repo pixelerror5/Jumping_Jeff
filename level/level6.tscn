@@ -9,6 +9,7 @@
 [ext_resource type="Texture2D" uid="uid://dimg8ylb05mjq" path="res://assests/bg/cave/grey_L4.png" id="7_tl20q"]
 [ext_resource type="PackedScene" uid="uid://cxmtx0c7uapss" path="res://object(scene)/killzone.tscn" id="8_7j5d6"]
 [ext_resource type="PackedScene" uid="uid://b7eqqomci38jb" path="res://object(scene)/yelloworb.tscn" id="9_vylse"]
+[ext_resource type="PackedScene" uid="uid://hvgbp0ugu5kq" path="res://object(scene)/next level.tscn" id="10_tl20q"]
 
 [sub_resource type="TileSetAtlasSource" id="TileSetAtlasSource_7j5d6"]
 texture = ExtResource("2_ebkm2")
@@ -306,6 +307,7 @@ offset_bottom = 400.0
 texture = ExtResource("5_7j5d6")
 
 [node name="greyl4" type="TextureRect" parent="greyl1" unique_id=214838260]
+visible = false
 texture_filter = 1
 layout_mode = 0
 offset_right = 640.0
@@ -313,6 +315,7 @@ offset_bottom = 400.0
 texture = ExtResource("7_tl20q")
 
 [node name="greyl3" type="TextureRect" parent="greyl1" unique_id=353206011]
+visible = false
 texture_filter = 1
 layout_mode = 0
 offset_right = 640.0
@@ -322,7 +325,7 @@ texture = ExtResource("6_vylse")
 [node name="TileMapLayer" type="TileMapLayer" parent="greyl1" unique_id=1196692103]
 texture_filter = 1
 scale = Vector2(1.7400001, 1.7400001)
-tile_map_data = PackedByteArray("AAAXAAsAAwACAAEAAAD//wAAAwACAAEAAAD//wEAAwACAAEAAAD//wIAAwACAAEAAAD//wMAAwACAAEAAAD//wQAAwACAAEAAAD//wUAAwACAAEAAAD//wYAAwACAAEAAAD//wcAAwACAAEAAAD//wgAAwACAAEAAAD//wkAAwACAAEAAAD//woAAwACAAEAAAD//wsAAwACAAEAAAAXAAAAAwACAAEAAAAXAAEAAwACAAEAAAAXAAIAAwACAAEAAAAXAAMAAwACAAEAAAAXAAQAAwACAAEAAAAXAAUAAwACAAEAAAAXAAYAAwACAAEAAAAXAAcAAwACAAEAAAAXAAgAAwACAAEAAAAXAAkAAwACAAEAAAAXAAoAAwACAAEAAAAAAAwAAAADAAQAAAABAAwAAAADAAQAAAAHAAwAAAADAAQAAAAMAAwAAAAFAAUAAAAMAAsAAAAFAAUAAAAMAAoAAAADAAQAAAAPAAQAAAADAAQAAAAJAAQAAAADAAQAAAAIAAQAAAADAAQAAAADAAIAAAADAAQAAAA=")
+tile_map_data = PackedByteArray("AAAXAAsAAwACAAEAAAD//wAAAwACAAEAAAD//wEAAwACAAEAAAD//wIAAwACAAEAAAD//wMAAwACAAEAAAD//wQAAwACAAEAAAD//wUAAwACAAEAAAD//wYAAwACAAEAAAD//wcAAwACAAEAAAD//wgAAwACAAEAAAD//wkAAwACAAEAAAD//woAAwACAAEAAAD//wsAAwACAAEAAAAXAAAAAwACAAEAAAAXAAEAAwACAAEAAAAXAAIAAwACAAEAAAAXAAMAAwACAAEAAAAXAAQAAwACAAEAAAAXAAUAAwACAAEAAAAXAAYAAwACAAEAAAAXAAcAAwACAAEAAAAXAAgAAwACAAEAAAAXAAkAAwACAAEAAAAXAAoAAwACAAEAAAAAAAwAAAADAAQAAAABAAwAAAADAAQAAAAHAAwAAAADAAQAAAAMAAwAAAAFAAUAAAAMAAsAAAAFAAUAAAAMAAoAAAADAAQAAAAPAAQAAAADAAQAAAAJAAQAAAADAAQAAAAIAAQAAAADAAQAAAADAAIAAAADAAQAAAD/////AwACAAEAAAD///7/AwACAAEAAAD///3/AwACAAEAAAD///z/AwACAAEAAAD///v/AwACAAEAAAD///r/AwACAAEAAAAXAP//AwACAAEAAAAXAP7/AwACAAEAAAAXAP3/AwACAAEAAAAXAPz/AwACAAEAAAAXAPv/AwACAAEAAAA=")
 tile_set = SubResource("TileSet_tl20q")
 script = SubResource("GDScript_x2bvr")
 
@@ -335,7 +338,7 @@ position = Vector2(351.3333, 480.3334)
 scale = Vector2(3.1581001, 3.1581001)
 
 [node name="yelloworb" parent="." unique_id=1150699572 instance=ExtResource("9_vylse")]
-position = Vector2(504, 270.495)
+position = Vector2(501.995, 270.495)
 
 [node name="RichTextLabel" type="RichTextLabel" parent="." unique_id=1108148267]
 offset_left = 425.33334
@@ -345,3 +348,6 @@ offset_bottom = 349.66666
 scale = Vector2(0.84, 0.84)
 text = "Timing window is super 
     tight form now on"
+
+[node name="next level" parent="." unique_id=823911210 instance=ExtResource("10_tl20q")]
+position = Vector2(21.333334, 21.333334)
