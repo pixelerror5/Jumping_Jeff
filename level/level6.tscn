@@ -306,31 +306,29 @@ offset_right = 640.0
 offset_bottom = 400.0
 texture = ExtResource("5_7j5d6")
 
-[node name="greyl4" type="TextureRect" parent="greyl1" unique_id=214838260]
-visible = false
-texture_filter = 1
-layout_mode = 0
-offset_right = 640.0
-offset_bottom = 400.0
-texture = ExtResource("7_tl20q")
-
 [node name="greyl3" type="TextureRect" parent="greyl1" unique_id=353206011]
-visible = false
 texture_filter = 1
 layout_mode = 0
 offset_right = 640.0
 offset_bottom = 400.0
 texture = ExtResource("6_vylse")
 
+[node name="greyl4" type="TextureRect" parent="greyl1/greyl3" unique_id=214838260]
+texture_filter = 1
+layout_mode = 0
+offset_right = 640.0
+offset_bottom = 400.0
+texture = ExtResource("7_tl20q")
+
 [node name="TileMapLayer" type="TileMapLayer" parent="greyl1" unique_id=1196692103]
 texture_filter = 1
 scale = Vector2(1.7400001, 1.7400001)
-tile_map_data = PackedByteArray("AAAXAAsAAwACAAEAAAD//wAAAwACAAEAAAD//wEAAwACAAEAAAD//wIAAwACAAEAAAD//wMAAwACAAEAAAD//wQAAwACAAEAAAD//wUAAwACAAEAAAD//wYAAwACAAEAAAD//wcAAwACAAEAAAD//wgAAwACAAEAAAD//wkAAwACAAEAAAD//woAAwACAAEAAAD//wsAAwACAAEAAAAXAAAAAwACAAEAAAAXAAEAAwACAAEAAAAXAAIAAwACAAEAAAAXAAMAAwACAAEAAAAXAAQAAwACAAEAAAAXAAUAAwACAAEAAAAXAAYAAwACAAEAAAAXAAcAAwACAAEAAAAXAAgAAwACAAEAAAAXAAkAAwACAAEAAAAXAAoAAwACAAEAAAAAAAwAAAADAAQAAAABAAwAAAADAAQAAAAHAAwAAAADAAQAAAAMAAwAAAAFAAUAAAAMAAsAAAAFAAUAAAAMAAoAAAADAAQAAAAPAAQAAAADAAQAAAAJAAQAAAADAAQAAAAIAAQAAAADAAQAAAADAAIAAAADAAQAAAD/////AwACAAEAAAD///7/AwACAAEAAAD///3/AwACAAEAAAD///z/AwACAAEAAAD///v/AwACAAEAAAD///r/AwACAAEAAAAXAP//AwACAAEAAAAXAP7/AwACAAEAAAAXAP3/AwACAAEAAAAXAPz/AwACAAEAAAAXAPv/AwACAAEAAAA=")
+tile_map_data = PackedByteArray("AAAXAAsAAwACAAEAAAD//wAAAwACAAEAAAD//wEAAwACAAEAAAD//wIAAwACAAEAAAD//wMAAwACAAEAAAD//wQAAwACAAEAAAD//wUAAwACAAEAAAD//wYAAwACAAEAAAD//wcAAwACAAEAAAD//wgAAwACAAEAAAD//wkAAwACAAEAAAD//woAAwACAAEAAAD//wsAAwACAAEAAAAXAAAAAwACAAEAAAAXAAEAAwACAAEAAAAXAAIAAwACAAEAAAAXAAMAAwACAAEAAAAXAAQAAwACAAEAAAAXAAUAAwACAAEAAAAXAAYAAwACAAEAAAAXAAcAAwACAAEAAAAXAAgAAwACAAEAAAAXAAkAAwACAAEAAAAXAAoAAwACAAEAAAAAAAwAAAADAAQAAAABAAwAAAADAAQAAAAHAAwAAAADAAQAAAAMAAwAAAAFAAUAAAAMAAsAAAAFAAUAAAAMAAoAAAADAAQAAAAPAAQAAAADAAQAAAAJAAQAAAADAAQAAAAIAAQAAAADAAQAAAADAAIAAAADAAQAAAD/////AwACAAEAAAD///7/AwACAAEAAAD///3/AwACAAEAAAD///z/AwACAAEAAAD///v/AwACAAEAAAD///r/AwACAAEAAAAXAP//AwACAAEAAAAXAP7/AwACAAEAAAAXAP3/AwACAAEAAAAXAPz/AwACAAEAAAAXAPv/AwACAAEAAAAXAAwAAwACAAEAAAA=")
 tile_set = SubResource("TileSet_tl20q")
 script = SubResource("GDScript_x2bvr")
 
 [node name="player" parent="greyl1" unique_id=2077548633 instance=ExtResource("4_p1usm")]
-position = Vector2(25.666626, 281.33337)
+position = Vector2(5.666666, 290.66666)
 scale = Vector2(3, 3)
 
 [node name="killzone" parent="greyl1" unique_id=1612089244 instance=ExtResource("8_7j5d6")]
@@ -338,7 +336,7 @@ position = Vector2(351.3333, 480.3334)
 scale = Vector2(3.1581001, 3.1581001)
 
 [node name="yelloworb" parent="." unique_id=1150699572 instance=ExtResource("9_vylse")]
-position = Vector2(501.995, 270.495)
+position = Vector2(501.995, 270.08)
 
 [node name="RichTextLabel" type="RichTextLabel" parent="." unique_id=1108148267]
 offset_left = 425.33334

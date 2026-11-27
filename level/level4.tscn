@@ -297,15 +297,6 @@ offset_right = 638.6667
 offset_bottom = 400.0
 texture = ExtResource("1_r1e6t")
 
-[node name="RichTextLabel" type="RichTextLabel" parent="TextureRect" unique_id=2018792334]
-layout_mode = 0
-offset_left = 23.333336
-offset_top = 275.6667
-offset_right = 516.2222
-offset_bottom = 315.6667
-scale = Vector2(1.5, 1.5)
-text = "pressing                     on yellow orb to jump mid air!"
-
 [node name="Spacebar" type="Sprite2D" parent="TextureRect" unique_id=361929424]
 position = Vector2(186.33334, 294)
 scale = Vector2(0.15193799, 0.1359289)
@@ -339,3 +330,11 @@ position = Vector2(444.3333, 217)
 
 [node name="yelloworb2" parent="." unique_id=964079527 instance=ExtResource("8_r1e6t")]
 position = Vector2(189.66666, 236.66667)
+
+[node name="RichTextLabel" type="RichTextLabel" parent="." unique_id=2018792334]
+offset_left = 23.333336
+offset_top = 275.6667
+offset_right = 516.2222
+offset_bottom = 315.6667
+scale = Vector2(1.5, 1.5)
+text = "pressing                     on yellow orb to jump mid air!"

@@ -310,30 +310,12 @@ scale = Vector2(3, 3)
 
 [node name="RichTextLabel" type="RichTextLabel" parent="TextureRect" unique_id=1903809794]
 layout_mode = 0
-offset_left = 386.3333
-offset_top = 267.0
-offset_right = 537.88885
-offset_bottom = 315.6667
-scale = Vector2(1.5, 1.5)
+offset_left = 373.33334
+offset_top = 274.3333
+offset_right = 524.8889
+offset_bottom = 323.0
+scale = Vector2(1.175, 1.175)
 text = "some time you can walk through wall"
-
-[node name="RichTextLabel2" type="RichTextLabel" parent="TextureRect" unique_id=2137808552]
-layout_mode = 0
-offset_left = 437.0
-offset_top = 207.33331
-offset_right = 527.0
-offset_bottom = 233.66664
-scale = Vector2(0.765, 0.765)
-text = "Tigh timing"
-
-[node name="RichTextLabel3" type="RichTextLabel" parent="TextureRect" unique_id=1215419410]
-layout_mode = 0
-offset_left = 54.00006
-offset_top = 326.66663
-offset_right = 144.00009
-offset_bottom = 352.99994
-scale = Vector2(0.765, 0.765)
-text = "Tigh timing"
 
 [node name="RichTextLabel4" type="RichTextLabel" parent="TextureRect" unique_id=827796950]
 layout_mode = 0
@@ -356,7 +338,7 @@ position = Vector2(26.666664, 335.66666)
 
 [node name="next level" parent="." unique_id=823911210 instance=ExtResource("7_ay7js")]
 modulate = Color(1, 1, 1, 0)
-position = Vector2(304, 300.33334)
+position = Vector2(330.33334, 299)
 
 [node name="WhiteArrowElementPng" type="Sprite2D" parent="." unique_id=1479958752]
 texture_filter = 1
