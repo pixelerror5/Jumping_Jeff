@@ -20,4 +20,4 @@ void fragment() {
 	vec4 color = texture(TEXTURE, UV);
 	COLOR = mix(color, line_color, outline - color.a);
 }
-//All of this https://github.com/gdquest-demos/godot-shaders thank you!!
+//All of this form https://github.com/gdquest-demos/godot-shaders thank you!!
