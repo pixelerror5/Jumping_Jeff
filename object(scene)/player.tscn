@@ -1,9 +1,15 @@
 [gd_scene format=3 uid="uid://cqrpqyppd3ul7"]
 
 [ext_resource type="Script" uid="uid://1whcqir10f1s" path="res://script/player.gd" id="1_ct4mp"]
+[ext_resource type="Shader" uid="uid://ce3gsu46fy56j" path="res://outline/player.gdshader" id="2_0h6vf"]
 [ext_resource type="Texture2D" uid="uid://c1l88l4dqsj4s" path="res://assests/player/idle.png" id="2_s4jxa"]
 [ext_resource type="Texture2D" uid="uid://uw8hf0f0f8w0" path="res://assests/player/jumping.png" id="3_oh5ij"]
 [ext_resource type="Texture2D" uid="uid://cfl4w0d6fwoyx" path="res://assests/player/walkiing.png" id="4_hp4bs"]
+
+[sub_resource type="ShaderMaterial" id="ShaderMaterial_0h6vf"]
+shader = ExtResource("2_0h6vf")
+shader_parameter/line_color = Color(1, 0, 0, 1)
+shader_parameter/line_thickness = 0.10000000475
 
 [sub_resource type="AtlasTexture" id="AtlasTexture_2hs0m"]
 atlas = ExtResource("2_s4jxa")
@@ -122,6 +128,7 @@ script = ExtResource("1_ct4mp")
 
 [node name="AnimatedSprite2D" type="AnimatedSprite2D" parent="." unique_id=834301734]
 texture_filter = 1
+material = SubResource("ShaderMaterial_0h6vf")
 sprite_frames = SubResource("SpriteFrames_k23kw")
 animation = &"walking"
 autoplay = "idle"
