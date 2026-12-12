@@ -1,0 +1,62 @@
+[gd_scene format=3 uid="uid://igay0li77u4s"]
+
+[ext_resource type="Texture2D" uid="uid://dqek0x0amyl6c" path="res://assests/bg/cave/grey_L1.png" id="1_7volc"]
+[ext_resource type="Texture2D" uid="uid://dsxs6p35b1e4i" path="res://assests/bg/cave/grey_L2.png" id="2_wxp8w"]
+[ext_resource type="Texture2D" uid="uid://dorxn1gt2rdmt" path="res://assests/bg/cave/grey_L3.png" id="3_h4r7u"]
+[ext_resource type="Texture2D" uid="uid://dimg8ylb05mjq" path="res://assests/bg/cave/grey_L4.png" id="4_hemmx"]
+[ext_resource type="PackedScene" uid="uid://cqrpqyppd3ul7" path="res://object(scene)/player.tscn" id="5_0piun"]
+[ext_resource type="PackedScene" uid="uid://cxmtx0c7uapss" path="res://object(scene)/killzone.tscn" id="6_ggfy1"]
+[ext_resource type="PackedScene" uid="uid://hvgbp0ugu5kq" path="res://object(scene)/next level.tscn" id="7_ehxvn"]
+[ext_resource type="PackedScene" uid="uid://pfplmbpuaate" path="res://object(scene)/cutscenetimer.tscn" id="8_8qa4t"]
+
+[node name="level7" type="Node2D" unique_id=1117501754]
+scale = Vector2(3, 3)
+
+[node name="greyl1" type="TextureRect" parent="." unique_id=2012644441]
+texture_filter = 1
+offset_right = 638.6667
+offset_bottom = 400.0
+texture = ExtResource("1_7volc")
+
+[node name="greyl2" type="TextureRect" parent="greyl1" unique_id=63879838]
+texture_filter = 1
+layout_mode = 0
+offset_right = 640.0
+offset_bottom = 400.0
+texture = ExtResource("2_wxp8w")
+
+[node name="greyl3" type="TextureRect" parent="greyl1" unique_id=353206011]
+texture_filter = 1
+layout_mode = 0
+offset_right = 640.0
+offset_bottom = 400.0
+texture = ExtResource("3_h4r7u")
+
+[node name="greyl4" type="TextureRect" parent="greyl1/greyl3" unique_id=214838260]
+texture_filter = 1
+layout_mode = 0
+offset_right = 640.0
+offset_bottom = 400.0
+texture = ExtResource("4_hemmx")
+
+[node name="player" parent="greyl1" unique_id=2077548633 instance=ExtResource("5_0piun")]
+position = Vector2(727.00006, 237.66666)
+scale = Vector2(3, 3)
+
+[node name="killzone" parent="greyl1" unique_id=1612089244 instance=ExtResource("6_ggfy1")]
+position = Vector2(351.3333, 480.3334)
+scale = Vector2(3.1581001, 3.1581001)
+
+[node name="RichTextLabel" type="RichTextLabel" parent="." unique_id=1108148267]
+offset_left = 53.0
+offset_top = 175.33336
+offset_right = 270.47974
+offset_bottom = 202.77238
+scale = Vector2(2.68, 2.68)
+text = "Remember first one is red"
+
+[node name="next level" parent="." unique_id=823911210 instance=ExtResource("7_ehxvn")]
+position = Vector2(727.3334, 351.33334)
+
+[node name="StaticBody2D" parent="." unique_id=1876053241 instance=ExtResource("8_8qa4t")]
+position = Vector2(684, 296.33334)
