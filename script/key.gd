@@ -12,3 +12,5 @@ func _on_body_entered(body):
 func _on_timer_timeout():
 	appearplat.position = Vector2(528.333, 139.667)
 	appearplat.visible = true
+	
+	
