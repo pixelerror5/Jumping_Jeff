@@ -1,0 +1,17 @@
+[gd_scene format=3 uid="uid://pfplmbpuaate"]
+
+[ext_resource type="Script" uid="uid://b0xm46rd1tyn" path="res://script/cutscenetimer.gd" id="1_7bacp"]
+
+[sub_resource type="RectangleShape2D" id="RectangleShape2D_hslyk"]
+size = Vector2(375, 43)
+
+[node name="StaticBody2D" type="StaticBody2D" unique_id=1876053241]
+script = ExtResource("1_7bacp")
+
+[node name="Timer" type="Timer" parent="." unique_id=1771125901]
+
+[node name="CollisionShape2D" type="CollisionShape2D" parent="." unique_id=1372928460]
+position = Vector2(177.5, 11.5)
+shape = SubResource("RectangleShape2D_hslyk")
+
+[connection signal="timeout" from="Timer" to="." method="_on_timer_timeout"]
